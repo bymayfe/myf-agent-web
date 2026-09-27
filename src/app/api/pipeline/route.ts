@@ -4,7 +4,7 @@
 
 import { NextRequest } from "next/server";
 import { getSettings, getProviders, getProviderApiKey, loadSession, saveSessionHistory } from "@/lib/store";
-import { executePipeline, PipelineStepEvent } from "@/lib/pipeline/pipelineRunner";
+import { executePipeline, PipelineStepEvent } from "@/lib/pipeline/pipelineRunnerPython";
 import { spawn } from "child_process";
 import readline from "readline";
 import path from "path";

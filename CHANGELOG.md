@@ -4,6 +4,19 @@ Bu projedeki tüm önemli değişiklikler bu dosyada belgelenmektedir. Format [K
 
 ---
 
+## [3.0.0] - 2026-09-27
+
+### ⚡ Python Çoklu-Ajan Pipeline Motoru Entegrasyonu & Laya System 1 Uyumlu UI
+
+- **Python Backend & Pipeline Köprüsü (`pipelineRunnerPython.ts`):**
+  - Web UI'dan CLI agent_system mimarisini doğrudan çalıştıran `pipelineRunnerPython.ts` motoru entegre edildi.
+  - `PipelineStepEvent` tip dışa aktarımı ve SSE (Server-Sent Events) canlı streaming akışı sağlandı.
+  - `PY_BACKEND_URL` ortam değişkeni desteği eklendi (`http://localhost:3005`).
+- **Laya System 1 Karar ve Refleks Motoru Görselleştirmesi:**
+  - Ajanların otonom döngü kırma, anlık durum analizi ve acil durum rota yönlendirmesi için ~30ms hızında çalışan Laya System 1 motoru durum bildirimleri Web arayüzüne taşındı.
+- **Log ve Metrik Takip Arayüzü (`/api/logs`):**
+  - Proje SQLite `.myfcli/logs.db` veritabanı üzerinden adım süreleri, model token metrikleri ve test sonuçları gerçek zamanlı izlenebilir hale getirildi.
+
 ## [1.11.0] - 2026-09-20
 
 ### ⚡ Yerel Model (llama.cpp / Ollama) Durum Tespiti & Akıllı Timer

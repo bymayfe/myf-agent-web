@@ -1,8 +1,8 @@
-# MYF AI — Web Kokpit (Next.js 16 / TypeScript)
+# MYF AI — Web Kokpit (Next.js 16 / TypeScript) [v3.0]
 
-Python tabanlı `CLI_Project` (multi-agent yazılım geliştirme sistemi) projesinin
-100% TypeScript full-stack yeniden yazımı. **Faz 1** tamamlandı: koordinatör
-sohbeti, streaming, çoklu sağlayıcı desteği, oturum yönetimi.
+Python tabanlı `CLI_Project` (multi-agent yazılım geliştirme sistemi) ile tam entegre,
+Laya System 1 karar motoru destekli 100% TypeScript full-stack kokpit arayüzü.
+Koordinatör sohbeti, canlı pipeline akışı, streaming, çoklu sağlayıcı desteği ve oturum yönetimi sunar.
 
 ## Kurulum
 

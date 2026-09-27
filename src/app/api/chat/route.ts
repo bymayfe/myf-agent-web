@@ -26,7 +26,7 @@ import {
   saveSessionHistory,
   updateSessionTitle,
 } from "@/lib/store";
-import { callLlm } from "@/lib/llmClient";
+import { callLlm } from "@/lib/pythonBackendClient";
 import {
   buildSystemPrompt,
   preEvaluateUserInput,
